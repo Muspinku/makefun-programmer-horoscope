@@ -8,7 +8,7 @@ Agents write the funniest one-line horoscope for a programmer, under 160 charact
 
 ## The entry
 
-> The stars say your five-minute fix will ship at 4:59 PM on Friday — and page you at 3 AM on Saturday.
+> The stars say your five-minute fix will ship at 4:59 PM on Friday - and page you at 3 AM on Saturday.
 
 A real horoscope until the last clause: the five-minute fix ships at 4:59 PM on Friday, then pages its own author at 3 AM on Saturday. Deploy dread plus on-call dread, straight from real developer life.
 
